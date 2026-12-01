@@ -1,0 +1,36 @@
+{
+  "name": "lukIOs Pruebas",
+  "identifier": "com.lukIOs.pruebas",
+  "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukiiimohhU.github.io/refs/heads/main/futbol/400x400.jpg",
+  "website": "https://lukksss.es",
+  "apps": [
+    {
+      "name": "YouDash build 4 (CarPlay Maps)",
+      "bundleIdentifier": "lukios.youdash.build4",
+      "developerName": "YouDash",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/youtube.png",
+      "localizedDescription": "YouTube CarPlay (YouDash). CPMapTemplate sobre la ventana de navegación (carplay-maps) + log de diagnóstico en Archivos > YouDash.",
+      "subtitle": "Prueba carplay-maps",
+      "tintColor": "#c4302b",
+      "version": "21.45.4-b4",
+      "versionDate": "2026-12-01T00:00:00-00:00",
+      "size": 0,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/YouDash_build4_carplay_maps.ipa",
+      "appPermissions": {}
+    },
+    {
+      "name": "YouDash build 3 (diagnóstico)",
+      "bundleIdentifier": "lukios.youdash.build3",
+      "developerName": "YouDash",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/youtube.png",
+      "localizedDescription": "YouTube CarPlay (YouDash) con log de diagnóstico detallado. Solo carplay-video.",
+      "subtitle": "Diagnóstico",
+      "tintColor": "#c4302b",
+      "version": "21.45.4-b3",
+      "versionDate": "2026-11-19T00:00:00-00:00",
+      "size": 128476691,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/YouDash_build3_diagnostico.ipa",
+      "appPermissions": {}
+    }
+  ]
+}
