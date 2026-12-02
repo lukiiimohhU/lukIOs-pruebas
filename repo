@@ -5,6 +5,20 @@
   "website": "https://lukksss.es",
   "apps": [
     {
+      "name": "YouDash build 9 (barra de control + pantalla grande)",
+      "bundleIdentifier": "lukios.youdash.build9",
+      "developerName": "YouDash",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/youtube.png",
+      "localizedDescription": "OK sobre el vídeo abre una barra de control propia en el coche: tiempo (girar = ±10 s), pausa, subtítulos y pantalla grande. En pantalla grande el vídeo se ajusta para no quedar tapado por la barra de CarPlay. Firmar con el perfil slot047 nuevo.",
+      "subtitle": "Controles en el coche",
+      "tintColor": "#c4302b",
+      "version": "21.45.4-b9",
+      "versionDate": "2026-12-02T20:30:00+01:00",
+      "size": 128527366,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/YouDash_build9.ipa",
+      "appPermissions": {}
+    },
+    {
       "name": "YouDash build 8 (controles del vídeo)",
       "bundleIdentifier": "lukios.youdash.build8",
       "developerName": "YouDash",
