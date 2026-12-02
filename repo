@@ -5,6 +5,20 @@
   "website": "https://lukksss.es",
   "apps": [
     {
+      "name": "YouDash build 7 (mando: pulsar y giro)",
+      "bundleIdentifier": "lukios.youdash.build7",
+      "developerName": "YouDash",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/youtube.png",
+      "localizedDescription": "Pulsar el mando abre el vídeo, un paso por cada clic de giro, la selección ya no se escapa a la barra de CarPlay. Firmar con el perfil slot047 nuevo.",
+      "subtitle": "Arreglos del mando",
+      "tintColor": "#c4302b",
+      "version": "21.45.4-b7",
+      "versionDate": "2026-12-02T03:00:00+01:00",
+      "size": 128504863,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/YouDash_build7.ipa",
+      "appPermissions": {}
+    },
+    {
       "name": "YouDash build 6 (vídeo en el coche + mando)",
       "bundleIdentifier": "lukios.youdash.build6",
       "developerName": "YouDash",
