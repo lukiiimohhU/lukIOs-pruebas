@@ -5,6 +5,20 @@
   "website": "https://lukksss.es",
   "apps": [
     {
+      "name": "YouDash build 6 (vídeo en el coche + mando)",
+      "bundleIdentifier": "lukios.youdash.build6",
+      "developerName": "YouDash",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/youtube.png",
+      "localizedDescription": "Imagen en el coche con el móvil bloqueado, botón «Enviar al coche» visible, recuadro del mando que no se sale de la lista. Firmar con el perfil slot047 nuevo.",
+      "subtitle": "Arreglos del build 5",
+      "tintColor": "#c4302b",
+      "version": "21.45.4-b6",
+      "versionDate": "2026-12-02T02:25:00+01:00",
+      "size": 128501215,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/YouDash_build6.ipa",
+      "appPermissions": {}
+    },
+    {
       "name": "YouDash build 5 (mando rotatorio)",
       "bundleIdentifier": "lukios.youdash.build5",
       "developerName": "YouDash",
