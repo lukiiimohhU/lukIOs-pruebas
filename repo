@@ -5,6 +5,20 @@
   "website": "https://lukksss.es",
   "apps": [
     {
+      "name": "Spotify con Jams (prueba 1)",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "Retrine + RetrineForce",
+      "iconURL": "https://raw.githubusercontent.com/lukiiimohhU/lukIOs/refs/heads/main/logos/spotify.png",
+      "localizedDescription": "Spotify 9.2.2 con Retrine 1.0.1-b13 y RetrineForce de prueba: botón de Jam junto a la Cola (como Taurus), los ajustes de lukksss aplicados una vez, y la etiqueta de «Your plan» del menú lateral en verde con «lukkssstore». Sustituye al Spotify instalado (mismo identificador) y conserva la sesión. Deja en Archivos > En mi iPhone > Spotify el archivo RetrineForce-plan-row.txt con cómo dibuja Spotify esa fila.",
+      "subtitle": "Jams y etiqueta lukkssstore",
+      "tintColor": "#1ED760",
+      "version": "9.2.2",
+      "versionDate": "2026-12-09T00:05:00+01:00",
+      "size": 128326056,
+      "downloadURL": "https://github.com/lukiiimohhU/lukIOs-pruebas/raw/refs/heads/main/iPAs/Spotify_Retrine_jams_prueba1.ipa",
+      "appPermissions": {}
+    },
+    {
       "name": "YouDash build 9 (barra de control + pantalla grande)",
       "bundleIdentifier": "lukios.youdash.build9",
       "developerName": "YouDash",
